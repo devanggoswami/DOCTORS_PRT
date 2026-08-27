@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Dental Care - Restore Your True Smile</title>
+  <!-- Version: VER1 - Hero Section Final Complete -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=8.0">
+</head>
+
+<body>
+  <div class="hero-wrapper">
+    <!-- Background Video -->
+    <video id="heroVideo" class="hero-bg-video" autoplay loop muted playsinline preload="auto">
+      <source src="assets/hero-video-mvp.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <!-- Header with requested Nav Menu -->
+    <header class="header">
+      <div class="header-container">
+        <!-- Top Bar: Logo, Menu & Actions combined on a single line -->
+        <div class="header-top-bar">
+          <!-- Left: Logo -->
+          <a href="index.html" class="logo">
+            <span class="logo-title">My Dental</span>
+            <span class="logo-subtitle">Care</span>
+          </a>
+
+          <!-- Center: Navigation Menu -->
+          <nav class="nav-menu" id="navMenu">
+            <ul class="nav-list">
+              <li class="nav-item">
+                <a href="#treatments" class="nav-link">TREATMENTS</a>
+              </li>
+              <li class="nav-item">
+                <a href="booking.html" class="nav-link">APPOINTMENTS</a>
+              </li>
+              <li class="nav-item">
+                <a href="#team" class="nav-link">OUR TEAM</a>
+              </li>
+              <li class="nav-item">
+                <a href="#about-us" class="nav-link">ABOUT US</a>
+              </li>
+              <li class="nav-item">
+                <a href="#contact" class="nav-link">CONTACT</a>
+              </li>
+            </ul>
+          </nav>
+
+          <!-- Right: Actions -->
+          <div class="header-actions">
+            <a href="booking.html" class="btn-book">BOOK NOW</a>
+            <button class="mobile-menu-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Hero Section -->
+    <main class="hero-section">
+      <div class="hero-container">
+        <!-- Left Content Area -->
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Restore <br>
+            Your True <br>
+            <span class="title-with-avatars">
+              Smile
+              <div class="avatars-cluster" aria-label="Over 2,000 satisfied patients">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80"
+                  alt="Patient avatar" class="avatar">
+                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&auto=format&fit=crop&q=80"
+                  alt="Patient avatar" class="avatar">
+                <span class="avatar-count">+2k</span>
+              </div>
+            </span>
+          </h1>
+
+          <p class="hero-subtitle hero-subtitle--desktop">
+            Using <strong>advanced digital technology</strong> and personalized care, our expert team delivers
+            comprehensive, pain-free dental treatments tailored to restore health, natural beauty, and a
+            <strong>confident smile</strong> you'll cherish.
+          </p>
+          <p class="hero-subtitle hero-subtitle--mobile">
+            <strong>Advanced digital technology</strong> for pain-free, personalized dental care.
+          </p>
+
+          <!-- Connect Now CTA Button -->
+          <a href="#contact" class="btn-connect-now">CONNECT NOW</a>
+        </div>
+      </div>
+    </main>
+
+    <!-- Bottom Features Section -->
+    <footer class="features-bar">
+      <div class="features-container">
+
+        <!-- Feature 1 -->
+        <div class="feature-item">
+          <div class="feature-icon-box">
+            <svg class="feature-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M12 2C8.5 2 6 4.5 6 8c0 3.5 1.5 5.5 2.5 7.5S10 19 10 21c0 .6.4 1 1 1h2c.6 0 1-.4 1-1 0-2 1.5-3.5 2.5-5.5s2.5-4 2.5-7.5c0-3.5-2.5-6-6-6Z" />
+              <path d="M12 5v4" />
+            </svg>
+          </div>
+          <div class="feature-text">
+            <h3 class="feature-title">Advanced Technology</h3>
+            <p class="feature-desc">Precision-driven treatments for the best results.</p>
+          </div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-item">
+          <div class="feature-icon-box">
+            <svg class="feature-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <path d="m9 11 2 2 4-4" />
+            </svg>
+          </div>
+          <div class="feature-text">
+            <h3 class="feature-title">Expert Doctors</h3>
+            <p class="feature-desc">Highly experienced and compassionate care.</p>
+          </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-item">
+          <div class="feature-icon-box">
+            <svg class="feature-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+            </svg>
+          </div>
+          <div class="feature-text">
+            <h3 class="feature-title">Patient Comfort</h3>
+            <p class="feature-desc">Your comfort and safety are our priority.</p>
+          </div>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feature-item">
+          <div class="feature-icon-box">
+            <svg class="feature-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+          </div>
+          <div class="feature-text">
+            <h3 class="feature-title">Easy Appointments</h3>
+            <p class="feature-desc">Book your slot quickly and hassle-free.</p>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+  </div>
+
+  <!-- Section 2: Why Patients Trust Us -->
+  <section class="trust-section" id="trust">
+
+    <!-- Full-bleed Realistic Dental Room Background Layer -->
+    <div class="trust-bg-layer">
+      <img src="assets/dental_room_full.jpg" alt="Realistic Dental Room Environment" class="trust-bg-img">
+      <div class="trust-bg-overlay"></div>
+    </div>
+
+    <div class="trust-container">
+
+      <!-- Top Row: Left Content Overlaid on Dental Room -->
+      <div class="trust-main-grid">
+        <!-- Left Content Column -->
+        <div class="trust-left-content">
+
+          <!-- Section Badge (Toggle Pill with Hover Zoom) -->
+          <div class="section-badge-pill reveal">
+            <span class="badge-dot"></span>
+            <span class="badge-text">WHY PATIENTS TRUST US</span>
+          </div>
+
+          <!-- Section Heading -->
+          <h2 class="trust-heading reveal">
+            Trusted by <br>
+            Thousands of <span class="highlight-lime">Smiles</span>
+          </h2>
+
+          <!-- Section Paragraph -->
+          <p class="trust-subparagraph reveal">
+            Our commitment to excellence, advanced technology, and patient-first approach makes us the most trusted
+            dental care partner.
+          </p>
+
+          <!-- Feature List Items -->
+          <div class="trust-features-list">
+
+            <!-- Item 1: Experienced & Caring Doctors -->
+            <div class="trust-feature-item reveal">
+              <div class="trust-icon-circle">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                  <circle cx="12" cy="7" r="4" />
+                </svg>
+              </div>
+              <div class="trust-feature-info">
+                <h3 class="trust-feature-title">Experienced & Caring Doctors</h3>
+                <p class="trust-feature-desc">Highly qualified professionals with years of expertise in dental care.</p>
+              </div>
+            </div>
+
+            <!-- Item 2: Advanced Technology -->
+            <div class="trust-feature-item reveal">
+              <div class="trust-icon-circle">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M12 2C8.5 2 6 4.5 6 8c0 3.5 1.5 5.5 2.5 7.5S10 19 10 21c0 .6.4 1 1 1h2c.6 0 1-.4 1-1 0-2 1.5-3.5 2.5-5.5s2.5-4 2.5-7.5c0-3.5-2.5-6-6-6Z" />
+                  <path d="M12 5v4" />
+                </svg>
+              </div>
+              <div class="trust-feature-info">
+                <h3 class="trust-feature-title">Advanced Technology</h3>
+                <p class="trust-feature-desc">State-of-the-art equipment for accurate diagnosis and effective
+                  treatments.</p>
+              </div>
+            </div>
+
+            <!-- Item 3: Comfortable & Safe Environment -->
+            <div class="trust-feature-item reveal">
+              <div class="trust-icon-circle">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                </svg>
+              </div>
+              <div class="trust-feature-info">
+                <h3 class="trust-feature-title">Comfortable & Safe Environment</h3>
+                <p class="trust-feature-desc">Hygienic clinic, painless treatments and your comfort is our priority.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Book Appointment Button -->
+          <a href="booking.html" class="btn-book-appointment reveal">
+            <span>BOOK APPOINTMENT</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- Bottom Stats Glass Bar -->
+      <div class="trust-stats-bar reveal">
+
+        <div class="trust-stat-box">
+          <div class="stat-icon-circle">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+              <line x1="9" y1="9" x2="9.01" y2="9" />
+              <line x1="15" y1="9" x2="15.01" y2="9" />
+            </svg>
+          </div>
+          <div class="stat-data">
+            <div class="stat-number">98%</div>
+            <div class="stat-label">Patient Satisfaction</div>
+          </div>
+        </div>
+
+        <div class="stat-divider"></div>
+
+        <div class="trust-stat-box">
+          <div class="stat-icon-circle">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          </div>
+          <div class="stat-data">
+            <div class="stat-number">4.9 <span class="stat-star">★</span></div>
+            <div class="stat-label">Average Rating</div>
+          </div>
+        </div>
+
+        <div class="stat-divider"></div>
+
+        <div class="trust-stat-box">
+          <div class="stat-icon-circle">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+          </div>
+          <div class="stat-data">
+            <div class="stat-number">2,000+</div>
+            <div class="stat-label">Happy Patients</div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Section 3: Solutions for Every Smile -->
+  <section class="solutions-section" id="treatments">
+    <div class="solutions-container">
+
+      <!-- Section Header -->
+      <div class="solutions-header text-center reveal">
+        <h2 class="solutions-title">
+          Solutions for <span class="highlight-lime">Every Smile</span>
+        </h2>
+        <p class="solutions-subtitle">
+          Comprehensive dental care tailored to your needs.
+        </p>
+      </div>
+
+      <!-- 6 Treatment Cards Grid -->
+      <div class="solutions-cards-grid">
+
+        <!-- Card 1: Cosmetic Dentistry -->
+        <div class="treatment-card reveal">
+          <div class="card-img-wrapper">
+            <img src="assets/treatment_cosmetic.jpg" alt="Cosmetic Dentistry" class="card-img">
+            <div class="card-img-gradient"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Cosmetic Dentistry</h3>
+            <p class="card-desc">Enhance your smile and boost confidence.</p>
+            <a href="#contact" class="card-arrow-btn" aria-label="Learn more about Cosmetic Dentistry">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2: Dental Implants -->
+        <div class="treatment-card reveal">
+          <div class="card-img-wrapper">
+            <img src="assets/treatment_implants.jpg" alt="Dental Implants" class="card-img">
+            <div class="card-img-gradient"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Dental Implants</h3>
+            <p class="card-desc">Long-lasting solutions for missing teeth.</p>
+            <a href="#contact" class="card-arrow-btn" aria-label="Learn more about Dental Implants">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 3: Orthodontics -->
+        <div class="treatment-card reveal">
+          <div class="card-img-wrapper">
+            <img src="assets/treatment_orthodontics.jpg" alt="Orthodontics" class="card-img">
+            <div class="card-img-gradient"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Orthodontics</h3>
+            <p class="card-desc">Straighten your teeth for a healthier smile.</p>
+            <a href="#contact" class="card-arrow-btn" aria-label="Learn more about Orthodontics">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 4: Root Canal Treatment -->
+        <div class="treatment-card reveal">
+          <div class="card-img-wrapper">
+            <img src="assets/treatment_rootcanal.jpg" alt="Root Canal Treatment" class="card-img">
+            <div class="card-img-gradient"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Root Canal Treatment</h3>
+            <p class="card-desc">Expert care to relieve pain and save teeth.</p>
+            <a href="#contact" class="card-arrow-btn" aria-label="Learn more about Root Canal Treatment">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 5: Teeth Whitening -->
+        <div class="treatment-card reveal">
+          <div class="card-img-wrapper">
+            <img src="assets/treatment_whitening.jpg" alt="Teeth Whitening" class="card-img">
+            <div class="card-img-gradient"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Teeth Whitening</h3>
+            <p class="card-desc">Brighter smile with advanced whitening.</p>
+            <a href="#contact" class="card-arrow-btn" aria-label="Learn more about Teeth Whitening">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 6: Pediatric Dentistry -->
+        <div class="treatment-card reveal">
+          <div class="card-img-wrapper">
+            <img src="assets/treatment_pediatric.jpg" alt="Pediatric Dentistry" class="card-img">
+            <div class="card-img-gradient"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Pediatric Dentistry</h3>
+            <p class="card-desc">Compassionate care for happy kids.</p>
+            <a href="#contact" class="card-arrow-btn" aria-label="Learn more about Pediatric Dentistry">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Glass Feature Bar (4 Items) -->
+      <div class="solutions-feature-bar reveal">
+
+        <div class="solutions-feature-item">
+          <div class="sol-icon-box">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              <polyline points="9 22 9 12 15 12 15 22" />
+            </svg>
+          </div>
+          <div class="sol-feature-text">
+            <h4 class="sol-feature-title">All Treatments</h4>
+            <p class="sol-feature-sub">Under One Roof</p>
+          </div>
+        </div>
+
+        <div class="sol-divider"></div>
+
+        <div class="solutions-feature-item">
+          <div class="sol-icon-box">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="4" width="16" height="16" rx="2" />
+              <rect x="9" y="9" width="6" height="6" />
+              <line x1="9" y1="1" x2="9" y2="4" />
+              <line x1="15" y1="1" x2="15" y2="4" />
+              <line x1="9" y1="20" x2="9" y2="23" />
+              <line x1="15" y1="20" x2="15" y2="23" />
+              <line x1="20" y1="9" x2="23" y2="9" />
+              <line x1="20" y1="15" x2="23" y2="15" />
+              <line x1="1" y1="9" x2="4" y2="9" />
+              <line x1="1" y1="15" x2="4" y2="15" />
+            </svg>
+          </div>
+          <div class="sol-feature-text">
+            <h4 class="sol-feature-title">Latest Technology</h4>
+            <p class="sol-feature-sub">for Best Results</p>
+          </div>
+        </div>
+
+        <div class="sol-divider"></div>
+
+        <div class="solutions-feature-item">
+          <div class="sol-icon-box">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+            </svg>
+          </div>
+          <div class="sol-feature-text">
+            <h4 class="sol-feature-title">Comfortable Care</h4>
+            <p class="sol-feature-sub">Every Step</p>
+          </div>
+        </div>
+
+        <div class="sol-divider"></div>
+
+        <div class="solutions-feature-item">
+          <div class="sol-icon-box">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+          </div>
+          <div class="sol-feature-text">
+            <h4 class="sol-feature-title">Your Smile</h4>
+            <p class="sol-feature-sub">Our Priority</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- VIEW ALL TREATMENTS CTA Button -->
+      <div class="solutions-cta-wrap reveal">
+        <a href="#treatments" class="btn-view-all-treatments">
+          <span>VIEW ALL TREATMENTS</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12" />
+            <polyline points="12 5 19 12 12 19" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Our Team (People Who Care. Experts You Can Trust.) -->
+  <section class="team-section" id="team">
+    <div class="team-container">
+
+      <!-- Top Grid: Left Info & Right Arch Team Photo -->
+      <div class="team-hero-grid">
+        <!-- Left Content Column -->
+        <div class="team-left-content">
+          <div class="section-badge-pill reveal">
+            <span class="badge-dot"></span>
+            <span class="badge-text">OUR TEAM</span>
+          </div>
+
+          <h2 class="team-main-heading reveal">
+            People Who Care. <br>
+            Experts You Can <span class="highlight-lime">Trust.</span>
+          </h2>
+
+          <p class="team-subtitle reveal">
+            Our experienced dental professionals are committed to providing personalized care and lasting smiles.
+          </p>
+
+          <!-- 3 Stats Counter Row -->
+          <div class="team-stats-row reveal">
+            <div class="team-stat-item">
+              <div class="team-stat-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <div class="team-stat-info">
+                <span class="stat-number">15+</span>
+                <span class="stat-label">Dental Specialists</span>
+              </div>
+            </div>
+
+            <div class="team-stat-divider"></div>
+
+            <div class="team-stat-item">
+              <div class="team-stat-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="7" />
+                  <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+                </svg>
+              </div>
+              <div class="team-stat-info">
+                <span class="stat-number">100+</span>
+                <span class="stat-label">Years Combined Experience</span>
+              </div>
+            </div>
+
+            <div class="team-stat-divider"></div>
+
+            <div class="team-stat-item">
+              <div class="team-stat-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+                  <line x1="9" y1="9" x2="9.01" y2="9" />
+                  <line x1="15" y1="9" x2="15.01" y2="9" />
+                </svg>
+              </div>
+              <div class="team-stat-info">
+                <span class="stat-number">2,000+</span>
+                <span class="stat-label">Happy Patients</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual: Arch-framed Team Image with Neon Accent -->
+        <div class="team-right-visual reveal">
+          <div class="arch-image-container">
+            <img src="assets/team_hero_group.jpg" alt="Our Expert Dental Team" class="team-arch-img">
+            <div class="neon-arch-stroke"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Middle Grid: Working Together for Your Smile + 3 Angled Cards + Quote -->
+      <div class="team-collab-grid reveal">
+        <!-- Left Sub-heading -->
+        <div class="collab-left-text">
+          <h3 class="collab-title">
+            Working Together <br>
+            for <span class="highlight-lime">Your Smile</span>
+          </h3>
+          <p class="collab-desc">
+            From diagnosis to treatment and aftercare — our team collaborates at every step to ensure the best outcome
+            for you.
+          </p>
+        </div>
+
+        <!-- Center 3 Angled Cards -->
+        <div class="angled-cards-row">
+          <div class="angled-card">
+            <img src="assets/team_collab_1.jpg" alt="Diagnosis & X-Ray Analysis" class="angled-img">
+            <div class="angled-overlay"></div>
+          </div>
+          <div class="angled-card">
+            <img src="assets/team_collab_2.jpg" alt="Personalized Treatment" class="angled-img">
+            <div class="angled-overlay"></div>
+          </div>
+          <div class="angled-card">
+            <img src="assets/team_collab_3.jpg" alt="Patient Collaboration" class="angled-img">
+            <div class="angled-overlay"></div>
+          </div>
+        </div>
+
+        <!-- Right Quote Box -->
+        <div class="collab-quote-box">
+          <span class="quote-mark open">“</span>
+          <p class="quote-text">
+            We believe exceptional dentistry comes from expertise, empathy, and a genuine commitment to our patients.
+          </p>
+          <span class="quote-mark close">”</span>
+        </div>
+      </div>
+
+      <!-- Bottom Glass Feature Bar (4 Items) -->
+      <div class="team-features-bar reveal">
+
+        <div class="team-feature-item">
+          <div class="team-icon-box">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+          </div>
+          <div class="team-feature-text">
+            <h4 class="team-feature-title">Collaborative Approach</h4>
+            <p class="team-feature-sub">We work together to deliver complete dental solutions.</p>
+          </div>
+        </div>
+
+        <div class="team-divider"></div>
+
+        <div class="team-feature-item">
+          <div class="team-icon-box">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+              <path d="M6 12v5c3 3 9 3 12 0v-5" />
+            </svg>
+          </div>
+          <div class="team-feature-text">
+            <h4 class="team-feature-title">Continuous Learning</h4>
+            <p class="team-feature-sub">We stay updated with the latest techniques and technology.</p>
+          </div>
+        </div>
+
+        <div class="team-divider"></div>
+
+        <div class="team-feature-item">
+          <div class="team-icon-box">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+            </svg>
+          </div>
+          <div class="team-feature-text">
+            <h4 class="team-feature-title">Patient-Focused Care</h4>
+            <p class="team-feature-sub">Your comfort, safety, and satisfaction come first.</p>
+          </div>
+        </div>
+
+        <div class="team-divider"></div>
+
+        <div class="team-feature-item">
+          <div class="team-icon-box">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <polyline points="9 12 11 14 15 10" />
+            </svg>
+          </div>
+          <div class="team-feature-text">
+            <h4 class="team-feature-title">Ethical & Transparent</h4>
+            <p class="team-feature-sub">Honest recommendations you can always trust.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- MEET OUR TEAM CTA Button -->
+      <div class="team-cta-wrap reveal">
+        <a href="#team" class="btn-meet-team">
+          <span>MEET OUR TEAM</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12" />
+            <polyline points="12 5 19 12 12 19" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Site Footer Section -->
+  <footer class="site-footer" id="contact">
+    <div class="footer-bg-watermark"></div>
+    <div class="footer-container">
+
+      <!-- Top Main Footer 5 Columns Grid -->
+      <div class="footer-grid">
+
+        <!-- Column 1: Logo, Intro, Newsletter & Socials -->
+        <div class="footer-col footer-col-brand">
+          <a href="index.html" class="footer-logo">
+            <svg class="footer-logo-icon" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path
+                d="M12 2C8.5 2 6 4.5 6 7.5C6 11 8.5 13 9 16C9.5 19 8 21 8 22H11C11.5 20.5 12 18 12 16.5C12 18 12.5 20.5 13 22H16C16 21 14.5 19 15 16C15.5 13 18 11 18 7.5C18 4.5 15.5 2 12 2Z"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <div class="logo-text">
+              <span class="logo-title">My Dental</span>
+              <span class="logo-subtitle">Care</span>
+            </div>
+          </a>
+
+          <p class="footer-brand-desc">
+            Creating healthy smiles with compassion, advanced care, and a commitment to excellence.
+          </p>
+
+          <div class="footer-newsletter">
+            <h4 class="footer-news-heading">STAY CONNECTED</h4>
+            <p class="footer-news-sub">Subscribe to our newsletter for tips, updates, and exclusive offers.</p>
+            <form class="footer-newsletter-form" onsubmit="event.preventDefault();">
+              <div class="input-wrap">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+                <input type="email" placeholder="Enter your email" required>
+              </div>
+              <button type="submit" class="btn-news-submit" aria-label="Subscribe">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </button>
+            </form>
+          </div>
+
+          <div class="footer-socials-wrap">
+            <h4 class="socials-heading">FOLLOW US</h4>
+            <div class="social-links">
+              <a href="#" class="social-icon" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                </svg>
+              </a>
+              <a href="#" class="social-icon" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg>
+              </a>
+              <a href="#" class="social-icon" aria-label="YouTube">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                  <path
+                    d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z" />
+                  <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#fff" />
+                </svg>
+              </a>
+              <a href="#" class="social-icon" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect x="2" y="9" width="4" height="12" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Column 2: QUICK LINKS -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">QUICK LINKS</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html"><span>›</span> Home</a></li>
+            <li><a href="#about-us"><span>›</span> About Us</a></li>
+            <li><a href="#treatments"><span>›</span> Treatments</a></li>
+            <li><a href="#team"><span>›</span> Our Team</a></li>
+            <li><a href="#testimonials"><span>›</span> Testimonials</a></li>
+            <li><a href="#contact"><span>›</span> Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: OUR SERVICES -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">OUR SERVICES</h4>
+          <ul class="footer-links-list">
+            <li><a href="#treatments"><span>›</span> Cosmetic Dentistry</a></li>
+            <li><a href="#treatments"><span>›</span> Dental Implants</a></li>
+            <li><a href="#treatments"><span>›</span> Orthodontics</a></li>
+            <li><a href="#treatments"><span>›</span> Root Canal Treatment</a></li>
+            <li><a href="#treatments"><span>›</span> Teeth Whitening</a></li>
+            <li><a href="#treatments"><span>›</span> Pediatric Dentistry</a></li>
+            <li><a href="#treatments"><span>›</span> Preventive Care</a></li>
+            <li><a href="#treatments"><span>›</span> Oral Surgery</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: CONTACT US -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">CONTACT US</h4>
+          <div class="footer-contact-items">
+
+            <a href="https://www.google.com/maps/search/?api=1&query=My+Dental+Care+Clinic+Harrow+London" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div class="contact-info">
+                <strong>My Dental Care Clinic</strong>
+                <p>Harrow , London</p>
+              </div>
+            </a>
+
+            <a href="tel:+44876543210" class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </div>
+              <div class="contact-info">
+                <strong>+44 8765 43210</strong>
+                <p>Mon - Sat: 9:00 AM - 7:00 PM</p>
+              </div>
+            </a>
+
+            <a href="mailto:info@mydentalcare.com" class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div class="contact-info">
+                <strong>info@mydentalcare.com</strong>
+                <p>We reply within 24 hours</p>
+              </div>
+            </a>
+
+            <a href="https://www.mydentalcare.com" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10" />
+                  <line x1="2" y1="12" x2="22" y2="12" />
+                  <path
+                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                </svg>
+              </div>
+              <div class="contact-info">
+                <strong>www.mydentalcare.com</strong>
+                <p>Visit our official website</p>
+              </div>
+            </a>
+
+          </div>
+        </div>
+
+        <!-- Column 5: CLINIC HOURS -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">CLINIC HOURS</h4>
+          <ul class="clinic-hours-list">
+            <li><span>Monday</span> <span>9:00 AM - 7:00 PM</span></li>
+            <li><span>Tuesday</span> <span>9:00 AM - 7:00 PM</span></li>
+            <li><span>Wednesday</span> <span>9:00 AM - 7:00 PM</span></li>
+            <li><span>Thursday</span> <span>9:00 AM - 7:00 PM</span></li>
+            <li><span>Friday</span> <span>9:00 AM - 7:00 PM</span></li>
+            <li><span>Saturday</span> <span>9:00 AM - 5:00 PM</span></li>
+            <li class="closed-row"><span>Sunday</span> <span class="closed-badge">Closed</span></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom Sub-Bar -->
+      <div class="footer-bottom-bar">
+
+        <div class="footer-priority">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="var(--accent-lime)" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            <polyline points="9 12 11 14 15 10" />
+          </svg>
+          <div class="priority-text">
+            <strong>Your smile is our priority.</strong>
+            <span>Thank you for trusting us with your dental care.</span>
+          </div>
+        </div>
+
+        <div class="footer-divider-v"></div>
+
+        <div class="footer-copyright">
+          <p>© 2026 My Dental Care. All rights reserved.</p>
+        </div>
+
+        <div class="footer-divider-v"></div>
+
+        <div class="footer-legal-links">
+          <a href="#">Privacy Policy</a>
+          <span>|</span>
+          <a href="#">Terms & Conditions</a>
+          <span>|</span>
+          <a href="#">Sitemap</a>
+        </div>
+
+        <div class="footer-divider-v"></div>
+
+        <div class="footer-crafted">
+          <span>Designed with 💚 for healthy smiles</span>
+        </div>
+
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

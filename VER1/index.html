@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmileLab - Restore Your True Smile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=8.0">
+</head>
+<body>
+  <div class="hero-wrapper">
+    <!-- Background Video -->
+    <video id="heroVideo" class="hero-bg-video" autoplay loop muted playsinline preload="auto">
+      <source src="assets/hero-video-mvp.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <!-- Header with requested Nav Menu -->
+    <header class="header">
+      <div class="header-container">
+        <!-- Top Bar: Logo, Menu & Actions combined on a single line -->
+        <div class="header-top-bar">
+          <!-- Left: Logo -->
+          <a href="index.html" class="logo">
+            <span class="logo-title">My Dental</span>
+            <span class="logo-subtitle">care</span>
+          </a>
+
+          <!-- Center: Navigation Menu -->
+          <nav class="nav-menu" id="navMenu">
+            <ul class="nav-list">
+              <li class="nav-item">
+                <a href="#treatments" class="nav-link">TREATMENTS</a>
+              </li>
+              <li class="nav-item">
+                <a href="#appointments" class="nav-link">APPOINTMENTS</a>
+              </li>
+              <li class="nav-item">
+                <a href="#our-team" class="nav-link">OUR TEAM</a>
+              </li>
+              <li class="nav-item">
+                <a href="#about-us" class="nav-link">ABOUT US</a>
+              </li>
+              <li class="nav-item">
+                <a href="#contact" class="nav-link">CONTACT</a>
+              </li>
+            </ul>
+          </nav>
+
+          <!-- Right: Actions -->
+          <div class="header-actions">
+            <a href="#appointments" class="btn-book">BOOK NOW</a>
+            <button class="mobile-menu-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Hero Section -->
+    <main class="hero-section">
+      <div class="hero-container">
+        <!-- Left Content Area -->
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Restore <br>
+            Your True <br>
+            <span class="title-with-avatars">
+              Smile
+              <div class="avatars-cluster" aria-label="Over 2,000 satisfied patients">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80" alt="Patient avatar" class="avatar">
+                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&auto=format&fit=crop&q=80" alt="Patient avatar" class="avatar">
+                <span class="avatar-count">+2k</span>
+              </div>
+            </span>
+          </h1>
+
+          <p class="hero-subtitle hero-subtitle--desktop">
+            Using <strong>advanced digital technology</strong> and personalized care, our expert team delivers comprehensive, pain-free dental treatments tailored to restore health, natural beauty, and a <strong>confident smile</strong> you'll cherish.
+          </p>
+          <p class="hero-subtitle hero-subtitle--mobile">
+            <strong>Advanced digital technology</strong> for pain-free, personalized dental care.
+          </p>
+
+          <!-- Connect Now CTA Button -->
+          <a href="#contact" class="btn-connect-now">CONNECT NOW</a>
+        </div>
+      </div>
+    </main>
+
+    <!-- Bottom Features Section -->
+    <footer class="features-bar">
+      <div class="features-container">
+        
+        <!-- Feature 1 -->
+        <div class="feature-item">
+          <div class="feature-icon-box">
+            <svg class="feature-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2C8.5 2 6 4.5 6 8c0 3.5 1.5 5.5 2.5 7.5S10 19 10 21c0 .6.4 1 1 1h2c.6 0 1-.4 1-1 0-2 1.5-3.5 2.5-5.5s2.5-4 2.5-7.5c0-3.5-2.5-6-6-6Z"/>
+              <path d="M12 5v4"/>
+            </svg>
+          </div>
+          <div class="feature-text">
+            <h3 class="feature-title">Advanced Technology</h3>
+            <p class="feature-desc">Precision-driven treatments for the best results.</p>
+          </div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-item">
+          <div class="feature-icon-box">
+            <svg class="feature-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="m9 11 2 2 4-4"/>
+            </svg>
+          </div>
+          <div class="feature-text">
+            <h3 class="feature-title">Expert Doctors</h3>
+            <p class="feature-desc">Highly experienced and compassionate care.</p>
+          </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-item">
+          <div class="feature-icon-box">
+            <svg class="feature-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+            </svg>
+          </div>
+          <div class="feature-text">
+            <h3 class="feature-title">Patient Comfort</h3>
+            <p class="feature-desc">Your comfort and safety are our priority.</p>
+          </div>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feature-item">
+          <div class="feature-icon-box">
+            <svg class="feature-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+          </div>
+          <div class="feature-text">
+            <h3 class="feature-title">Easy Appointments</h3>
+            <p class="feature-desc">Book your slot quickly and hassle-free.</p>
+          </div>
+        </div>
+
+      </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
